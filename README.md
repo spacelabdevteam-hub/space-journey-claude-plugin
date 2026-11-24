@@ -2,6 +2,7 @@
 
 [![Claude Plugin](https://img.shields.io/badge/Claude-Plugin-blueviolet?style=flat-square)](https://code.claude.com/docs/en/mcp)
 [![MCP Standard](https://img.shields.io/badge/MCP-Remote%20HTTP-10B981?style=flat-square)](https://spacejourney.app)
+[![Space Journey MCP connector](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 El estándar mundial en **Turismo Contemplativo y Conexión Sensorial** (*Slow Travel* y bienestar del viajero con su destino), diseñado como un complemento oficial y servidor remoto HTTP del **Model Context Protocol (MCP)** para Claude Code y Claude Desktop.
